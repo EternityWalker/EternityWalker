@@ -1,7 +1,7 @@
 <!-- GitHub Profile README — Rahul Singh (@rahulsinghaspqwv) -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:172554,100:7c3aed&text=RAHUL%20SINGH&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Experimenter&descAlignY=59&descSize=18&animation=fadeIn" alt="Rahul Singh animated banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:172554,100:7c3aed&text=RANISH%20VASHUD&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Experimenter&descAlignY=59&descSize=18&animation=fadeIn" alt="Rahul Singh animated banner" />
 
 <a href="https://github.com/rahulsinghaspqwv"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=800&color=8B5CF6&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Android+Developer;Python+%7C+AI%2FML+%7C+Automation;Building+Apps%2C+APIs+%26+Hardware+Projects;Turning+Ideas+Into+Working+Code" alt="Typing animation" /></a>
 
@@ -16,7 +16,7 @@
 ### `> whoami`
 
 ```yaml
-name: Rahul Singh
+name: Rahul-Singh
 alias: ranishvashud
 focus:
   - Full-stack web development
